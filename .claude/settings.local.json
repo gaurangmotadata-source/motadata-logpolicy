@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(winget install *)",
+      "Bash(export PATH=\"/c/Program Files/nodejs:$PATH\")",
+      "Bash(npm install *)",
+      "Bash(node scripts/inspect-log-policy.js)",
+      "Bash(node -e \"const d=require\\('./scripts/log-policy-dom.json'\\); console.log\\('LABELS:',d.labels.map\\(l=>l.text\\).join\\(' | '\\)\\); console.log\\('BUTTONS:',d.buttons.map\\(b=>b.text||b.className\\).join\\(' | '\\)\\); console.log\\('INPUTS count:',d.inputs.length\\);\")",
+      "Bash(node -e \"const d=require\\('./scripts/log-policy-dom.json'\\); console.log\\('LABELS:',d.labels.map\\(l=>l.text\\).join\\(' | '\\)\\); console.log\\('BUTTONS:',d.buttons.map\\(b=>b.text||b.className.slice\\(0,40\\)\\).join\\(' | '\\)\\); console.log\\('INPUT placeholders:',d.inputs.map\\(i=>i.placeholder||i.name||i.className\\).filter\\(Boolean\\).join\\(' | '\\)\\);\")",
+      "Bash(node -e ' *)",
+      "Bash(node -e \"const d=require\\('./scripts/log-policy-dom.json'\\); console.log\\('LABELS:',d.labels.map\\(l=>l.text\\).join\\(' | '\\)\\); console.log\\('INPUTS:',d.inputs.map\\(i=>i.placeholder||i.name||i.id||i.className.slice\\(0,30\\)\\).join\\(' | '\\)\\);\")",
+      "Bash(npx playwright *)",
+      "Bash(node scripts/inspect-counter-popup.js)",
+      "Bash(node scripts/inspect-dropdowns.js)",
+      "Bash(node scripts/trace-ping.js)",
+      "Bash(node scripts/find-arrows.js)"
+    ]
+  }
+}

@@ -1,0 +1,463 @@
+{
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "policy-name",
+      "id": "policy-name",
+      "placeholder": null,
+      "ariaLabel": null,
+      "dataTestid": null,
+      "className": "ant-input"
+    },
+    {
+      "tag": "input",
+      "type": null,
+      "name": null,
+      "id": null,
+      "placeholder": null,
+      "ariaLabel": null,
+      "dataTestid": null,
+      "className": "ant-select-search__field"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": null,
+      "id": null,
+      "placeholder": "Select Counter",
+      "ariaLabel": null,
+      "dataTestid": null,
+      "className": "ant-input"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": null,
+      "id": null,
+      "placeholder": "Select Aggr.",
+      "ariaLabel": null,
+      "dataTestid": null,
+      "className": "ant-input"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": null,
+      "id": null,
+      "placeholder": "Select Operator.",
+      "ariaLabel": null,
+      "dataTestid": null,
+      "className": "ant-input"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": null,
+      "id": null,
+      "placeholder": "Value",
+      "ariaLabel": null,
+      "dataTestid": null,
+      "className": "ant-input"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": null,
+      "id": null,
+      "placeholder": "Everywhere",
+      "ariaLabel": null,
+      "dataTestid": null,
+      "className": "ant-input"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": null,
+      "id": null,
+      "placeholder": " ",
+      "ariaLabel": null,
+      "dataTestid": null,
+      "className": "dropdown-trigger-input ant-input ant-input-disabled"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": null,
+      "id": null,
+      "placeholder": "Result By",
+      "ariaLabel": null,
+      "dataTestid": null,
+      "className": "ant-input"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": null,
+      "id": null,
+      "placeholder": null,
+      "ariaLabel": null,
+      "dataTestid": null,
+      "className": "ant-radio-button-input"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": null,
+      "id": null,
+      "placeholder": null,
+      "ariaLabel": null,
+      "dataTestid": null,
+      "className": "ant-radio-button-input"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": null,
+      "id": null,
+      "placeholder": null,
+      "ariaLabel": null,
+      "dataTestid": null,
+      "className": "ant-radio-button-input"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": null,
+      "id": null,
+      "placeholder": null,
+      "ariaLabel": null,
+      "dataTestid": null,
+      "className": "ant-radio-button-input"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": null,
+      "id": null,
+      "placeholder": null,
+      "ariaLabel": null,
+      "dataTestid": null,
+      "className": "ant-radio-button-input"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": null,
+      "id": null,
+      "placeholder": null,
+      "ariaLabel": null,
+      "dataTestid": null,
+      "className": "ant-radio-button-input"
+    },
+    {
+      "tag": "input",
+      "type": null,
+      "name": null,
+      "id": null,
+      "placeholder": "Select...",
+      "ariaLabel": null,
+      "dataTestid": null,
+      "className": "ant-calendar-picker-input ant-input"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": null,
+      "id": null,
+      "placeholder": "Select",
+      "ariaLabel": null,
+      "dataTestid": null,
+      "className": "ant-input"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": null,
+      "id": null,
+      "placeholder": null,
+      "ariaLabel": null,
+      "dataTestid": null,
+      "className": "ant-radio-button-input"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": null,
+      "id": null,
+      "placeholder": null,
+      "ariaLabel": null,
+      "dataTestid": null,
+      "className": "ant-radio-button-input"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": null,
+      "id": null,
+      "placeholder": null,
+      "ariaLabel": null,
+      "dataTestid": null,
+      "className": "ant-radio-button-input"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "subject",
+      "id": null,
+      "placeholder": "Subject",
+      "ariaLabel": null,
+      "dataTestid": null,
+      "className": "ant-input"
+    },
+    {
+      "tag": "textarea",
+      "type": null,
+      "name": "message",
+      "id": null,
+      "placeholder": "Message",
+      "ariaLabel": null,
+      "dataTestid": null,
+      "className": "ant-input"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": null,
+      "id": null,
+      "placeholder": "@User or Email or /Handle or #User Profile or !syslog profile or SNMP trap Profile",
+      "ariaLabel": null,
+      "dataTestid": null,
+      "className": "w-full ant-input ant-input-sm"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": null,
+      "id": null,
+      "placeholder": "Select",
+      "ariaLabel": null,
+      "dataTestid": null,
+      "className": "ant-input"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": null,
+      "id": null,
+      "placeholder": "Select",
+      "ariaLabel": null,
+      "dataTestid": null,
+      "className": "ant-input"
+    }
+  ],
+  "buttons": [
+    {
+      "text": "",
+      "type": "button",
+      "dataTestid": null,
+      "className": "ant-btn ant-btn-primary ant-btn-circle button-transparent button-shadow rounded"
+    },
+    {
+      "text": "",
+      "type": "button",
+      "dataTestid": null,
+      "className": "ant-btn ant-btn-primary ant-btn-circle button-transparent button-shadow rounded"
+    },
+    {
+      "text": "",
+      "type": "button",
+      "dataTestid": null,
+      "className": "ant-btn ant-btn-primary ant-btn-circle button-transparent button-shadow rounded"
+    },
+    {
+      "text": "OFF",
+      "type": "button",
+      "dataTestid": null,
+      "className": "mr-2 mb-5 ant-switch"
+    },
+    {
+      "text": "",
+      "type": "submit",
+      "dataTestid": null,
+      "className": "ant-btn ant-btn-primary ant-btn-circle ant-btn-sm button-transparent rounded"
+    },
+    {
+      "text": "OFF",
+      "type": "button",
+      "dataTestid": null,
+      "className": "ant-switch"
+    },
+    {
+      "text": "Create New Runbook",
+      "type": "button",
+      "dataTestid": null,
+      "className": "items-center mt-4 ant-btn ant-btn-primary button-shadow rounded"
+    },
+    {
+      "text": "Create Policy",
+      "type": "submit",
+      "dataTestid": null,
+      "className": "mr-4 ant-btn ant-btn-primary button-shadow rounded"
+    },
+    {
+      "text": "Reset",
+      "type": "button",
+      "dataTestid": null,
+      "className": "ant-btn ant-btn-default button-shadow rounded"
+    }
+  ],
+  "labels": [
+    {
+      "text": "Policy Name",
+      "htmlFor": null,
+      "className": "ant-form-item-required"
+    },
+    {
+      "text": "Tag",
+      "htmlFor": null,
+      "className": ""
+    },
+    {
+      "text": "Counter",
+      "htmlFor": null,
+      "className": "ant-form-item-required"
+    },
+    {
+      "text": "Aggregation",
+      "htmlFor": null,
+      "className": ""
+    },
+    {
+      "text": "Operator",
+      "htmlFor": null,
+      "className": ""
+    },
+    {
+      "text": "Source Filter",
+      "htmlFor": null,
+      "className": ""
+    },
+    {
+      "text": "Source",
+      "htmlFor": null,
+      "className": ""
+    },
+    {
+      "text": "Result By",
+      "htmlFor": null,
+      "className": ""
+    },
+    {
+      "text": "Alert Type",
+      "htmlFor": null,
+      "className": "ant-form-item-required"
+    },
+    {
+      "text": "Scheduled",
+      "htmlFor": null,
+      "className": "ant-radio-button-wrapper ant-radio-button-wrapper-checked"
+    },
+    {
+      "text": "Real Time",
+      "htmlFor": null,
+      "className": "ant-radio-button-wrapper"
+    },
+    {
+      "text": "Scheduler Type",
+      "htmlFor": null,
+      "className": ""
+    },
+    {
+      "text": "Once",
+      "htmlFor": null,
+      "className": "ant-radio-button-wrapper ant-radio-button-wrapper-checked"
+    },
+    {
+      "text": "Daily",
+      "htmlFor": null,
+      "className": "ant-radio-button-wrapper"
+    },
+    {
+      "text": "Weekly",
+      "htmlFor": null,
+      "className": "ant-radio-button-wrapper"
+    },
+    {
+      "text": "Monthly",
+      "htmlFor": null,
+      "className": "ant-radio-button-wrapper"
+    },
+    {
+      "text": "Start Date",
+      "htmlFor": null,
+      "className": "ant-form-item-required"
+    },
+    {
+      "text": "Hours",
+      "htmlFor": null,
+      "className": "ant-form-item-required"
+    },
+    {
+      "text": "Severity",
+      "htmlFor": null,
+      "className": "ant-form-item-required"
+    },
+    {
+      "text": "Critical",
+      "htmlFor": null,
+      "className": "ant-radio-button-wrapper"
+    },
+    {
+      "text": "Major",
+      "htmlFor": null,
+      "className": "ant-radio-button-wrapper ant-radio-button-wrapper-checked"
+    },
+    {
+      "text": "Warning",
+      "htmlFor": null,
+      "className": "ant-radio-button-wrapper"
+    },
+    {
+      "text": "Suppress Action",
+      "htmlFor": null,
+      "className": ""
+    },
+    {
+      "text": "Subject",
+      "htmlFor": null,
+      "className": "ant-form-item-required"
+    },
+    {
+      "text": "Message",
+      "htmlFor": null,
+      "className": "ant-form-item-required"
+    },
+    {
+      "text": "Notify",
+      "htmlFor": null,
+      "className": "mb-1 mr-2"
+    },
+    {
+      "text": "Play Sound",
+      "htmlFor": null,
+      "className": "mr-2"
+    },
+    {
+      "text": "Select Actions to Trigger",
+      "htmlFor": null,
+      "className": ""
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h4",
+      "text": "Create Policy"
+    },
+    {
+      "tag": "h4",
+      "text": "Log Policy"
+    }
+  ],
+  "sectionsText": []
+}
